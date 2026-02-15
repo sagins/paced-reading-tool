@@ -110,6 +110,4 @@ npm run preview
 - No file uploads
 - No external storage of document content
 
-## License
 
-MIT (or your preferred license)
